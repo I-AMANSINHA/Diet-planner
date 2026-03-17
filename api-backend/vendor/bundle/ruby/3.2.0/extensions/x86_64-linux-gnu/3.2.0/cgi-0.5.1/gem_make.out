@@ -1,0 +1,18 @@
+current directory: /home/intrcity/test/diet-planner/api-backend/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.1/ext/cgi/escape
+/usr/bin/ruby3.2 -I/usr/lib/ruby/vendor_ruby extconf.rb
+creating Makefile
+
+current directory: /home/intrcity/test/diet-planner/api-backend/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260309-109232-4o74hz sitelibdir\=./.gem.20260309-109232-4o74hz clean
+
+current directory: /home/intrcity/test/diet-planner/api-backend/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260309-109232-4o74hz sitelibdir\=./.gem.20260309-109232-4o74hz
+compiling escape.c
+linking shared-object cgi/escape.so
+
+current directory: /home/intrcity/test/diet-planner/api-backend/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260309-109232-4o74hz sitelibdir\=./.gem.20260309-109232-4o74hz install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20260309-109232-4o74hz/cgi
+
+current directory: /home/intrcity/test/diet-planner/api-backend/vendor/bundle/ruby/3.2.0/gems/cgi-0.5.1/ext/cgi/escape
+make DESTDIR\= sitearchdir\=./.gem.20260309-109232-4o74hz sitelibdir\=./.gem.20260309-109232-4o74hz clean

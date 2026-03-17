@@ -1,0 +1,22 @@
+######## database connection #############
+
+
+
+default: &default
+  adapter: postgresql
+  encoding: unicode
+#  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+  pool: 5
+  username: 
+  password: 
+  host:
+
+development:
+  <<: *default
+  database: diet_planner_development
+
+test:
+  <<: *default
+  database: diet_planner_test
+
+

@@ -1,0 +1,14 @@
+common: &default_settings
+  license_key: 'xyz'
+  agent_enabled: true
+  app_name: 'Diet Planner Local'
+
+development:
+  <<: *default_settings
+  monitor_mode: true        # ← ENABLED for local
+  developer_mode: true      # ← Browser UI at /newrelic
+
+production:
+  <<: *default_settings
+  monitor_mode: true
+
