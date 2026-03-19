@@ -13,7 +13,6 @@ Calculate daily nutrition totals
 🏗️ Stack
 
 React Frontend → Rails 7.1 API → PostgreSQL
-Docker Compose (dev + prod)
 New Relic monitoring
 
 
@@ -21,5 +20,21 @@ New Relic monitoring
 
 Backend: test:4001/meals
 Frontend: test:4002
+
+AND
+
+For Docker-compose 
+
+3 services:
+├── backend     → localhost:4001 (Rails API)
+├── frontend   → localhost:4002 (React)  
+└── db         → localhost:5432 (Postgres)
+
+1 command:
+docker-compose up --build
+
+✅ Done! All 3 running instantly!
+
+
 
 That's it! Full-stack diet tracker in 1 command. 🎉
